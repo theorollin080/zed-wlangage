@@ -1,0 +1,17 @@
+name = "WLangage"
+grammar = "wlangage"
+path_suffixes = ["wl", "src", "wfm", "wdd", "wdp", "wdr", "wds", "wdw", "wgp", "wst"]
+line_comments = ["// "]
+block_comment = { start = "/*", end = "*/" }
+autoclose_before = ";:.,=}])>"
+
+[brackets]
+enabled = true
+
+[indent]
+tab_width = 2
+unit = "\t"
+
+[overrides.keywords]
+# Case-insensitive keyword matching hint for Zed
+case_insensitive = true

@@ -1,0 +1,151 @@
+{
+  "if": {
+    "prefix": "si",
+    "body": ["SI ${1:condition} ALORS", "\t${2:// code}", "FIN"],
+    "description": "SI ... ALORS ... FIN"
+  },
+  "if-else": {
+    "prefix": "sison",
+    "body": ["SI ${1:condition} ALORS", "\t${2:// code}", "SINON", "\t${3:// code}", "FIN"],
+    "description": "SI ... ALORS ... SINON ... FIN"
+  },
+  "for": {
+    "prefix": "pour",
+    "body": ["POUR ${1:i} = ${2:1} À ${3:10}", "\t${4:// code}", "FIN"],
+    "description": "POUR i = 1 À n ... FIN"
+  },
+  "for-step": {
+    "prefix": "pourpas",
+    "body": ["POUR ${1:i} = ${2:1} À ${3:10} PAS ${4:1}", "\t${5:// code}", "FIN"],
+    "description": "POUR avec PAS"
+  },
+  "foreach": {
+    "prefix": "pourtout",
+    "body": ["POUR TOUT ${1:élément} DE ${2:tableau}", "\t${3:// code}", "FIN"],
+    "description": "POUR TOUT ... DE ... FIN"
+  },
+  "while": {
+    "prefix": "tantque",
+    "body": ["TANTQUE ${1:condition}", "\t${2:// code}", "FIN"],
+    "description": "TANTQUE ... FIN"
+  },
+  "switch": {
+    "prefix": "selon",
+    "body": [
+      "SELON ${1:variable}",
+      "\tCAS ${2:valeur1} :",
+      "\t\t${3:// code}",
+      "\tCAS ${4:valeur2} :",
+      "\t\t${5:// code}",
+      "\tAUTRE CAS :",
+      "\t\t${6:// code}",
+      "FIN"
+    ],
+    "description": "SELON ... CAS ... FIN"
+  },
+  "procedure": {
+    "prefix": "proc",
+    "body": [
+      "PROCÉDURE ${1:NomProcédure}(${2:paramètres})",
+      "\t${3:// code}",
+      "FIN"
+    ],
+    "description": "PROCÉDURE ... FIN"
+  },
+  "function": {
+    "prefix": "fonc",
+    "body": [
+      "FONCTION ${1:NomFonction}(${2:paramètres}) : ${3:ENTIER}",
+      "\t${4:// code}",
+      "\tRETOUR ${5:valeur}",
+      "FIN"
+    ],
+    "description": "FONCTION ... FIN"
+  },
+  "class": {
+    "prefix": "classe",
+    "body": [
+      "CLASSE ${1:NomClasse}",
+      "\tPUBLIC :",
+      "\t\t${2:sAttribut} EST UNE ${3:CHAÎNE}",
+      "",
+      "\tCONSTRUCTEUR(${4:paramètres})",
+      "\t\t${5:// initialisation}",
+      "\tFIN",
+      "FIN"
+    ],
+    "description": "CLASSE ... FIN"
+  },
+  "try": {
+    "prefix": "essaie",
+    "body": [
+      "ESSAIE",
+      "\t${1:// code risqué}",
+      "EN CAS D'ERREUR",
+      "\t${2:// gestion erreur}",
+      "FIN ESSAIE"
+    ],
+    "description": "ESSAIE ... EN CAS D'ERREUR ... FIN ESSAIE"
+  },
+  "var-string": {
+    "prefix": "vars",
+    "body": "LOCAL ${1:sVariable} EST UNE CHAÎNE = \"${2}\"",
+    "description": "Variable CHAÎNE locale"
+  },
+  "var-int": {
+    "prefix": "vari",
+    "body": "LOCAL ${1:nVariable} EST UN ENTIER = ${2:0}",
+    "description": "Variable ENTIER locale"
+  },
+  "var-bool": {
+    "prefix": "varb",
+    "body": "LOCAL ${1:bVariable} EST UN BOOLÉEN = ${2:VRAI}",
+    "description": "Variable BOOLÉEN locale"
+  },
+  "var-real": {
+    "prefix": "varr",
+    "body": "LOCAL ${1:rVariable} EST UN RÉEL = ${2:0.0}",
+    "description": "Variable RÉEL locale"
+  },
+  "var-array": {
+    "prefix": "vart",
+    "body": "LOCAL ${1:tTableau} EST UN TABLEAU DE ${2:CHAÎNE}",
+    "description": "Variable TABLEAU locale"
+  },
+  "info": {
+    "prefix": "info",
+    "body": "Info(${1:message})",
+    "description": "Afficher une boîte Info"
+  },
+  "trace": {
+    "prefix": "trace",
+    "body": "Trace(${1:valeur})",
+    "description": "Trace de débogage"
+  },
+  "hlit": {
+    "prefix": "hlit",
+    "body": "HLit(${1:Fichier}, ${2:Rubrique}, ${3:Valeur})",
+    "description": "HLit - Lire un enregistrement HF"
+  },
+  "hlitpremier": {
+    "prefix": "hlprem",
+    "body": [
+      "HLitPremier(${1:Fichier}, ${2:Rubrique})",
+      "TANTQUE PAS HEnDehors()",
+      "\t${3:// traitement}",
+      "\tHLitSuivant(${1:Fichier}, ${2:Rubrique})",
+      "FIN"
+    ],
+    "description": "Parcours HF Classic"
+  },
+  "hreq": {
+    "prefix": "hreq",
+    "body": [
+      "SI PAS HExécuteRequêteSQL(${1:RequêteSQL}, hRequêteDéfaut, ${2:\"SELECT * FROM ...\"})",
+      "\tErreur(HErreurInfo())",
+      "\tRETOUR",
+      "FIN"
+    ],
+    "description": "Exécuter une requête SQL HF"
+  }
+}
