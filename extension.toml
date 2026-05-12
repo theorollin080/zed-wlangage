@@ -4,8 +4,8 @@ description = "Support complet du WLangage (PCSOFT) pour Zed — WinDev, WebDev,
 version = "0.1.0"
 schema_version = 1
 authors = ["theorollin <theorollin080@gmail.com>"]
-repository = "https://github.com/theorollin/zed-wlangage"
+repository = "https://github.com/theorollin080/zed-wlangage"
 
 [grammars.wlangage]
-repository = "https://github.com/theorollin/tree-sitter-wlangage"
+repository = "https://github.com/theorollin080/tree-sitter-wlangage"
 commit = "e028bc64d9e303913d518b7c7aa071e776535057"
