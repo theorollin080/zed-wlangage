@@ -41,7 +41,7 @@ CLASSE Personne
 FIN
 
 // ─── Classe EmployéPremium (héritage) ────────────────────────
-CLASSE EmployéPremium HÉRITE Personne
+CLASSE EmpsloyéPremium HÉRITE Personne
 
 	PUBLIC :
 		rSalaire  EST UN RÉEL
@@ -162,11 +162,11 @@ FIN
 
 // ─── Gestion de dates ─────────────────────────────────────────
 PROCÉDURE ExempleDate()
-	LOCAL dAujourd'hui EST UNE DATE = DateDuJour()
-	LOCAL dDansUnAn    EST UNE DATE = DateAjoute(dAujourd'hui, "0001-00-00")
-	LOCAL nJoursRestants EST UN ENTIER = DateDiff(dAujourd'hui, dDansUnAn)
+	LOCAL dAujourdhui EST UNE DATE = DateDuJour()
+	LOCAL dDansUnAn    EST UNE DATE = DateAjoute(dAujourdhui, "0001-00-00")
+	LOCAL nJoursRestants EST UN ENTIER = DateDiff(dAujourdhui, dDansUnAn)
 
-	Trace("Aujourd'hui : " + DateVersChaine(dAujourd'hui, "JJ/MM/AAAA"))
+	Trace("Aujourd'hui : " + DateVersChaine(dAujourdhui, "JJ/MM/AAAA"))
 	Trace("Dans un an  : " + DateVersChaine(dDansUnAn, "JJ/MM/AAAA"))
 	Trace("Jours restants : " + nJoursRestants)
 FIN

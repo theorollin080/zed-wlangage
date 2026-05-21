@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"$env:LOCALAPPDATA\\\\Zed\" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 20 FullName)",
+      "PowerShell(Get-ChildItem \"$env:APPDATA\\\\Zed\" -ErrorAction SilentlyContinue; Get-ChildItem \"$env:LOCALAPPDATA\\\\Zed\" -ErrorAction SilentlyContinue; Get-ChildItem \"$HOME\\\\.zed\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-ChildItem \"$env:LOCALAPPDATA\\\\Zed\\\\logs\" | Sort-Object LastWriteTime -Descending | Select-Object -First 5 Name, LastWriteTime)",
+      "PowerShell(Get-ChildItem \"$env:LOCALAPPDATA\\\\Zed\\\\extensions\" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 20 FullName)",
+      "PowerShell(Get-ChildItem \"$env:LOCALAPPDATA\\\\Zed\\\\logs\" -Force | Sort-Object LastWriteTime -Descending | Select-Object Name, LastWriteTime)",
+      "PowerShell(Get-ChildItem \"$env:LOCALAPPDATA\\\\Zed\\\\logs\" -Force -ErrorAction SilentlyContinue | Select-Object -First 10 Name; dir \"$env:LOCALAPPDATA\\\\Zed\\\\logs\")",
+      "Bash(ls -la \"/c/Users/theorollin/AppData/Local/Zed/logs/\" 2>/dev/null && echo \"done\" || echo \"empty or not found\")",
+      "Bash(grep -i \"wlangage\\\\|compile\\\\|grammar\\\\|failed\\\\|error\\\\|install\\\\|dev extension\" \"/c/Users/theorollin/AppData/Local/Zed/logs/Zed.log\" | tail -40)",
+      "Bash(node -e ' *)",
+      "Bash(grep -n \"identifier.*=\\\\|/\\\\[a-z\\\\|/\\\\[A-Z\\\\|\\\\\\\\/[a-zA-Z\\\\|token.*ident\\\\|regex.*ident\" \"C:/Users/theorollin/zed-wlangage/grammars/wlangage/grammar.js\")",
+      "Bash(node_modules/.bin/tree-sitter parse *)",
+      "Bash(node_modules/.bin/tree-sitter query *)",
+      "PowerShell(Get-ChildItem \"$env:LOCALAPPDATA\\\\Zed\\\\extensions\" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 30 FullName)"
+    ]
+  }
+}

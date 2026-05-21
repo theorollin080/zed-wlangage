@@ -8,4 +8,4 @@ repository = "https://github.com/theorollin080/zed-wlangage"
 
 [grammars.wlangage]
 repository = "https://github.com/theorollin080/tree-sitter-wlangage"
-commit = "e028bc64d9e303913d518b7c7aa071e776535057"
+commit = "77a87d5c7d2c6806b2c5f2d5c1d27ce26e3ce37b"

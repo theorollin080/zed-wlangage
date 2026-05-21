@@ -1,21 +1,16 @@
 ; Document outline for WLangage — shows in Zed's symbol panel
 
-; Procedures
 (procedure_declaration
-  name: (identifier) @name) @item
+  name: (procedure_name) @name) @item
 
-; Functions
 (function_declaration
-  name: (identifier) @name) @item
+  name: (function_name) @name) @item
 
-; Classes
 (class_declaration
-  name: (identifier) @name) @item
+  name: (class_name) @name) @item
 
-; Constructors
 (constructor_declaration) @item
 
-; Global variables
 (variable_declaration
   (scope_modifier) @_mod
   name: (identifier) @name
